@@ -1,0 +1,13 @@
+torch
+torchvision
+numpy
+matplotlib
+seaborn
+pandas
+scikit-learn
+tensorflow
+spacy
+datasets
+regex
+SimpleITK
+tqdm
