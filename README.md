@@ -1,4 +1,4 @@
-# A Journey Through Neural Network Architectures
+# Studies in Neural Network Architectures
 
 This repository is a curated collection of my personal experiments and implementations of various neural network architectures. As a senior machine learning engineer, I believe in staying current through hands-on practice. This project serves as my digital lab, where I deconstruct, build, and test everything from foundational concepts to state-of-the-art models.
 
@@ -11,22 +11,30 @@ The repository is organized by the primary neural network paradigm being explore
 ```
 .
 ├── advanced-concepts
-│   ├── attention/              # Transformer from scratch for Eng-De translation
-│   ├── diffusion/              # Denoising Diffusion Probabilistic Models (DDPM) on MNIST
-│   ├── machine-translation/    # Nepali-to-English translation with PyTorch Transformers
-│   └── vision-transformers/    # Fine-tuning ViT for image classification on CIFAR-100
+│   ├── benchmarks-nn-frameworks/   # JAX vs. PyTorch vs. Keras (Benchmarking MNIST dataset)
+│   ├── attention/                  # Transformer from scratch for Eng-De translation
+│   ├── diffusion/                  # Denoising Diffusion Probabilistic Models (DDPM) on MNIST
+│   ├── machine-translation/        # Nepali-to-English translation with PyTorch Transformers
+│   └── vision-transformers/        # Fine-tuning ViT for image classification on CIFAR-100
 │
-├── convolutional-neural-nets
-│   ├── cnn-advanced-architecture/    # Flexible, JSON-configurable CNN for FER2013, MNIST, CIFAR
-│   ├── cnn-advanced-architecture-3D/ # 3D-CNN for LUNA16 medical imaging dataset
-│   ├── cnn-learning-hyper-params/    # Automating hyperparameter tuning for CNNs
-│   └── neural_style_transfer/        # Neural Style Transfer with VGG-19 and Keras
 │
 ├── deep-reinforcement-learning
 │   └── brachistochrone/        # Solving the Brachistochrone problem with DDPG
 │
 ├── recurrent-neural-nets
 │   └── lstm/                   # Using LSTMs to predict behavior in chaotic systems
+|
+├── convolutional-neural-nets
+│   ├── cnn-advanced-architecture/    # Flexible, JSON-configurable CNN for FER2013, MNIST, CIFAR
+│   ├── cnn-advanced-architecture-3D/ # 3D-CNN for LUNA16 medical imaging dataset
+│   ├── cnn-learning-hyper-params/    # Automating hyperparameter tuning for CNNs
+│   ├── ann-tensorflow/     # Building convolutional neural networks from scratch using tensorflow
+│   └── neural_style_transfer/        # Neural Style Transfer with VGG-19 and Keras
+|
+├── deep-neural-nets
+│   └── ann-numpy/          # Building artificial neural networks from scratch using numpy
+│   ├── ann-tensorflow/     # Building artificial neural networks from scratch using tensorflow
+│   └── complex-ann         # Building complex valued neural networks from scratch using numpy
 │
 ├── docker-compose.yml
 ├── requirements.txt
